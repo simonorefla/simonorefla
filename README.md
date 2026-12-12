@@ -1,7 +1,7 @@
 ## aspiring programmer
 - Automation ([@Python](https://github.com/python), [@AutoHotKey](https://github.com/AutoHotkey))
-- 
-More works such as Roblox Pentesting (when i feel like it) below:
+
+More works such as Roblox Pentesting, freestyle work (when i feel like it) below:
 [@bconfirmed](https://github.com/bconfirmed)
 
 <!--
