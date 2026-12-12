@@ -1,10 +1,10 @@
 ## Hi there 👋
 
 #### aspiring programmer
-- Automation @Python, @AutoHotkey
-
+- Automation ([@Python](https://github.com/python), [@AutoHotKey](https://github.com/AutoHotkey))
+- 
 More works such as Roblox Pentesting (when i feel like it) below:
-@bconfirmed
+[@bconfirmed](https://github.com/bconfirmed)
 
 <!--
 **simonorefla/simonorefla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
