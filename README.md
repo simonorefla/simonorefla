@@ -1,6 +1,4 @@
-## Hi there 👋
-
-#### aspiring programmer
+## aspiring programmer
 - Automation ([@Python](https://github.com/python), [@AutoHotKey](https://github.com/AutoHotkey))
 - 
 More works such as Roblox Pentesting (when i feel like it) below:
