@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+#### aspiring programmer
+- Automation @Python, @AutoHotkey
+
+More works such as Roblox Pentesting (when i feel like it) below:
+@bconfirmed
+
 <!--
 **simonorefla/simonorefla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
